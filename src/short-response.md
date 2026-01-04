@@ -17,7 +17,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 ### Response 1
 
-Your response here...
+Encapsualation is the bundling of data and methods into a class or object. Encapsulation emphasizes limiting access direct access to an objects properties and instead interacting with them through methods. 
 
 ---
 
@@ -39,7 +39,7 @@ First, define what a **closure** is in your own words and then explain how this 
 
 ### Response 2
 
-Your response here...
+A closure is when a function can access variables from its outer scope even after that outer function has finished running. In this example, the function `.map()` remembers the `multiplier` variable. Because of this closure, each number in the array can still be multiplied by the `multiplier` value.
 
 ---
 
@@ -54,12 +54,13 @@ const makeAnimal = (name, species, sound) => {
   const animal = {
     name: name,
     species: species,
-    makeNoise: () => {
+    makeNoise: ()  {
       console.log(`${this.name} the ${this.species} says ${sound}`)
     }
   }
   return animal;
 }
+
 
 const betty = makeAnimal('betty', 'cat', 'meow');
 betty.makeNoise(); // undefined the undefined says meow
@@ -76,4 +77,4 @@ Finally, update the code snippet above to fix it.
 
 ### Response 3
 
-Your response here...
+The `this` keyword refers to the object that is calling that function. In this code snippet, `makeNoise` is wriiten as an arrow function, and arrow functions do not have their own `this`. Instead, they use `this` from the surrounding scope, which is why `this.name` and `this.species` are undefined.
